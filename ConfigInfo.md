@@ -96,7 +96,7 @@ produces the output shown below:
 
 ![text.png](../images/text.png)
 
-The dialog window dimensions are adjusted automatically according to the number of strings and their lengths. Do not make the lines too long, because the window may get out of the screen range with no scroll bar provided.
+The dialog window dimensions are adjusted automatically according to the number of strings and their lengths. Do not make the lines too long, because the window may get out of the screen range with no scroll bar provided :wink:.
 ***
 
 You can cancel the SFX operation by:
