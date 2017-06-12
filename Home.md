@@ -30,7 +30,7 @@ Starting with version 1.1 beta the module requires Windows 2000 or later. Window
 
 The module development is an ongoing process. It keeps gaining new features, as you can see in the [History of changes](History). Meanwhile some bugs are possible, and you can report them using the contact information at the top of the page.
 
-There is no built-in functionality for replacing the SFX archive icon , but you can easily do this yourself. See [Replacing 7z sfx archive icon](Icon) for instructions.
+There is no built-in functionality for replacing the SFX archive icon :unamused:, but you can easily do this yourself. See [Replacing 7z sfx archive icon](Icon) for instructions.
 
 **Important!** You CAN NOT change icons for modules compressed with UPX utility.
  
