@@ -17,12 +17,12 @@ It is possible to specify both '**ExecuteFile**' and '**RunProgram**' parameters
 ***
 
 **IMPORTANT!** Certain two-symbol sequences in the Value are parsed as follows:
-- \\ = \
-- \" = "
-- \n = caret return
-- \t = tabulation (TAB)
+- \\\\ = \\
+- \\" = "
+- \\n = caret return
+- \\t = tabulation (TAB)
 
-As a result, you **MUST** use **DOUBLE** backslashes (**\\**) wherever you normally use backslashes (**\**) (e.g. in paths or dialog texts). Similarly, if the Value contains double quotes (**"**), you **MUST** precede them with a backslash (**\"**).
+As a result, you **MUST** use **DOUBLE** backslashes (**\\\\**) wherever you normally use backslashes (**\\**) (e.g. in paths or dialog texts). Similarly, if the Value contains double quotes (**"**), you **MUST** precede them with a backslash (**\\"**).
 ***
 
 In addition to the regular environment variables (%SYSTEMDRIVE%, %PROGRAMFILES%, etc), **during the module** operation the environment variables defined by user in '**SetEnvironment**' parameters are available as well as extra variables pointing to the following folders on the hard drive:
@@ -65,7 +65,7 @@ For '**RunProgram**' and all '**AutoInstall**' parameters you **CAN/MUST** enclo
 
 You **CAN** do so, even if the path and file name DO NOT contain spaces. You **MUST** do so, if the path or/and file name CONTAIN spaces. This is due to the fact that the full path is formed AFTER expanding the variables. For instance,
 
-   RunProgram="nowait:%ProgramFiles%\\test.exe /s"
+    RunProgram="nowait:%ProgramFiles%\\test.exe /s"
 
 In this string file name and its path do not contain spaces; however, after expanding the %ProgramFiles% variable the full path may contain spaces (i.e. C:\Program Files). Therefore, it is recommended to always enclose the path and file name in quotes:
 
@@ -88,8 +88,10 @@ Multiple lines of text are allowed in dialog windows controlled by the following
 - 'FinishMessage'
 - 'HelpText'
 
-Any symbols can be used in text. Slashes (\) and quotes (") are subject to the "Leading Slash" rule (see above). For example, having the following text in the config file:
-`HelpText="Here is how to use (\"quotes\" and parenthesis)\nHere's how to specify path C:\\Windows\nHere's how to use TAB\nStart\tTab1\tTab2\tTab3"`
+Any symbols can be used in text. Slashes (\\) and quotes (") are subject to the "Leading Slash" rule (see above). For example, having the following text in the config file:
+
+    HelpText="Here is how to use (\"quotes\" and parenthesis)\nHere's how to specify path C:\\Windows\nHere's how to use TAB\nStart\tTab1\tTab2\tTab3"
+
 produces the output shown below:
 
 The dialog window dimensions are adjusted automatically according to the number of strings and their lengths. Do not make the lines too long, because the window may get out of the screen range with no scroll bar provided.
