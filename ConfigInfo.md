@@ -94,7 +94,7 @@ Any symbols can be used in text. Slashes (\\) and quotes (") are subject to the 
 
 produces the output shown below:
 
-![text.png](../images/text.png)
+![text.png](../wiki/images/text.png)
 
 The dialog window dimensions are adjusted automatically according to the number of strings and their lengths. Do not make the lines too long, because the window may get out of the screen range with no scroll bar provided :wink:.
 ***
