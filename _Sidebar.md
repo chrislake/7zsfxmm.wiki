@@ -1,0 +1,1 @@
+[Slash](ConfigInfo#slash)
