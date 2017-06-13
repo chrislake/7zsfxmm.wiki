@@ -31,3 +31,23 @@ Text
 * [ErrorTitle](Parameters#ErrorTitle)
 * [FinishMessage](Parameters#FinishMessage)
 * [HelpText](Parameters#HelpText)
+
+Prefixes
+* [fmX](Prefixes#fmX)
+* [hidcon](Prefixes#hidcon)
+* [nowait](Prefixes#nowait)
+
+Switches
+* [-!](Prefixes#-!)
+* [-ai](Prefixes#-ai)
+* [-aiX](Prefixes#-aiX)
+* [-fmX](Prefixes#-fmX)
+* [-gfX](Prefixes#-gfX)
+* [-gmX](Prefixes#-gmX)
+* [-h or -?](Prefixes#-hor-?)
+* [-nr](Prefixes#-nr)
+* [-omX](Prefixes#-omX)
+* [-sdX](Prefixes#-sdX)
+* [-sfxconfig](Prefixes#-sfxconfig)
+* [-sfxversion](Prefixes#-sfxversion)
+* [-y](Prefixes#-y)
