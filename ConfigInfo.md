@@ -16,7 +16,7 @@ It is possible to specify both `ExecuteFile` and `RunProgram` parameters in the 
 - The file you need to execute after the extraction does not have to be placed in the root of archive. The search sequence is as follows: extraction folder first, then paths specified in the %PATH% environment variable.
 ***
 
-**IMPORTANT!** Certain two-symbol sequences in the Value are parsed as follows:
+<a name="slash"/>**IMPORTANT!** Certain two-symbol sequences in the Value are parsed as follows:
 - \\\\ = \\
 - \\" = "
 - \\n = caret return
@@ -88,7 +88,7 @@ Multiple lines of text are allowed in dialog windows controlled by the following
 - `FinishMessage`
 - `HelpText`
 
-Any symbols can be used in text. Slashes (\\) and quotes (") are subject to the "Leading Slash" rule (see above). For example, having the following text in the config file:
+Any symbols can be used in text. Slashes (\\) and quotes (") are subject to the "Leading Slash" rule ([see above](#slash)). For example, having the following text in the config file:
 
     HelpText="Here is how to use (\"quotes\" and parenthesis)\nHere's how to specify path C:\\Windows\nHere's how to use TAB\nStart\tTab1\tTab2\tTab3"
 
